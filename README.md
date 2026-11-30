@@ -13,7 +13,7 @@
 > [⬇️下载最新版](https://github.com/mashukui/pgy_spider/releases) | [🎬使用演示](https://www.bilibili.com/video/BV14J4m1T7tb) | [🏠产品主页](https://mashukui.github.io/pgy_spider/) | [💳开通使用](https://mgnb.pro/product/pgy)
 
 <p align="center">
-  <a href="README.md">简体中文 README</a> | <a href="README.en.md">English README</a>
+  <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
 
 ## 👋 软件简介
