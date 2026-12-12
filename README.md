@@ -81,9 +81,9 @@
 
 ### 软件主界面
 
-当前软件已升级至v2.3版：
+当前软件已升级至v2.5版：
+<img width="822" height="670" alt="v2 5_界面" src="https://github.com/user-attachments/assets/e92cccad-90c9-4601-8aa7-657c14481fde" />
 
-<img alt="蒲公英v2 3" src="https://github.com/user-attachments/assets/ba9c4954-038e-48cf-8613-ee336d81143f" />
 
 ### cookie自动配置
 
