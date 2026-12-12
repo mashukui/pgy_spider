@@ -1,6 +1,6 @@
 <div align="center">
 
-# pgy_spider
+# 蒲公英采集软件 · pgy_spider
 
 [![Release](https://img.shields.io/github/v/release/mashukui/pgy_spider?style=flat)](https://github.com/mashukui/pgy_spider/releases) [![最近更新](https://img.shields.io/github/release-date/mashukui/pgy_spider?style=flat)](https://github.com/mashukui/pgy_spider/releases) ![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20%7C%20macOS-blue?style=flat)
 
