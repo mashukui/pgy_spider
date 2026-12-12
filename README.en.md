@@ -82,9 +82,8 @@ The software can continue to enter detail pages based on collected creator ids a
 
 ### Main Interface
 
-The current software version has been upgraded to v2.3:
-
-<img alt="Pugongying v2.3" src="https://github.com/user-attachments/assets/ba9c4954-038e-48cf-8613-ee336d81143f" />
+The current software version has been upgraded to v2.5:
+<img width="822" height="670" alt="v2 5_界面" src="https://github.com/user-attachments/assets/fa951d38-4c84-4849-9165-269ca29a8d8a" />
 
 ### Cookie Auto Configuration
 
