@@ -6,9 +6,7 @@
 
 </div>
 
-> 小红书蒲公英 KOL 采集工具 / Xiaohongshu Pugongying KOL crawler GUI，支持按筛选条件采集博主列表、进入博主详情页采集核心商业数据，并导出 CSV 文件。
->
-> 支持 Windows/macOS，无需配置 Python 环境；仓库用于软件介绍、版本发布、使用说明和问题反馈，完整源码暂不公开。
+> 蒲公英爬虫软件，支持按条件筛选博主列表，以及博主详情和商业数据采集。
 >
 > [下载最新版](https://github.com/mashukui/pgy_spider/releases) | [使用演示](https://www.bilibili.com/video/BV14J4m1T7tb) | [产品主页](https://mashukui.github.io/pgy_spider/) | [开通使用](https://mgnb.pro/product/pgy)
 

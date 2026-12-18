@@ -6,9 +6,7 @@
 
 </div>
 
-> Xiaohongshu Pugongying KOL data collection tool / Xiaohongshu Pugongying KOL crawler GUI, supporting creator list collection by filtering conditions, creator detail collection, core commercial data extraction, and CSV export.
->
-> Supports Windows/macOS with no Python environment required. This repository is used for software introduction, release distribution, usage documentation, and issue feedback. The complete source code is not publicly available.
+> Pugongying scraper supporting filtered creator list and creator detail collection.
 >
 > [Download Latest Release](https://github.com/mashukui/pgy_spider/releases) | [Video Demo](https://www.bilibili.com/video/BV14J4m1T7tb) | [Homepage](https://mashukui.github.io/pgy_spider/) | [Purchase Access](https://mgnb.pro/product/pgy)
 
