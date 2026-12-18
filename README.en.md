@@ -6,18 +6,18 @@
 
 </div>
 
-> 🔥 Xiaohongshu Pugongying KOL data collection tool / Xiaohongshu Pugongying KOL crawler GUI, supporting creator list collection by filtering conditions, creator detail collection, core commercial data extraction, and CSV export.
+> Xiaohongshu Pugongying KOL data collection tool / Xiaohongshu Pugongying KOL crawler GUI, supporting creator list collection by filtering conditions, creator detail collection, core commercial data extraction, and CSV export.
 >
-> 💡 Supports Windows/macOS with no Python environment required. This repository is used for software introduction, release distribution, usage documentation, and issue feedback. The complete source code is not publicly available.
+> Supports Windows/macOS with no Python environment required. This repository is used for software introduction, release distribution, usage documentation, and issue feedback. The complete source code is not publicly available.
 >
-> [⬇️Download Latest Release](https://github.com/mashukui/pgy_spider/releases) | [🎬Video Demo](https://www.bilibili.com/video/BV14J4m1T7tb) | [🏠Homepage](https://mashukui.github.io/pgy_spider/) | [💳Purchase Access](https://mgnb.pro/product/pgy)
+> [Download Latest Release](https://github.com/mashukui/pgy_spider/releases) | [Video Demo](https://www.bilibili.com/video/BV14J4m1T7tb) | [Homepage](https://mashukui.github.io/pgy_spider/) | [Purchase Access](https://mgnb.pro/product/pgy)
 
 
 <p align="center">
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
 
-## 👋 Overview
+## Overview
 
 `pgy_spider` is a desktop GUI tool designed for Xiaohongshu Pugongying creator filtering, media buying, and KOL data organization. It is built around the Pugongying "Find Creators" page and supports filtering creators by note keyword, note type, follower count, image-text quote, and search page range. It can also enter creator detail pages to collect core fields such as quotes, follower demographics, read and engagement metrics, and sponsored note performance.
 
@@ -27,40 +27,55 @@ It is suitable for the following scenarios:
 
 | Scenario | Description |
 | --- | --- |
-| ✅ Creator screening | Batch organize candidate KOLs by keyword, note type, follower count, quote range, and other filters |
-| ✅ Media buying | Compare creator quotes, estimated read cost, engagement medians, and sponsored note performance for campaign planning |
-| ✅ Brand seeding | Find suitable Xiaohongshu creators around industry, category, and competitor keywords |
-| ✅ Data archiving | Save creator profile data, follower demographics, and commercial collaboration data from Pugongying pages as CSV |
+| Creator screening | Batch organize candidate KOLs by keyword, note type, follower count, quote range, and other filters |
+| Media buying | Compare creator quotes, estimated read cost, engagement medians, and sponsored note performance for campaign planning |
+| Brand seeding | Find suitable Xiaohongshu creators around industry, category, and competitor keywords |
+| Data archiving | Save creator profile data, follower demographics, and commercial collaboration data from Pugongying pages as CSV |
 
-## ⚙️ Features
+## Table of Contents
+
+- [Features](#features)
+- [Quick Start](#quick-start)
+- [Supported Platforms](#supported-platforms)
+- [Screenshots](#screenshots)
+- [Output Fields](#output-fields)
+- [Technical Notes](#technical-notes)
+- [Pricing](#pricing)
+- [License and Activation Rules](#license-and-activation-rules)
+- [Changelog](#changelog)
+- [FAQ](#faq)
+- [Compliance Statement](#%EF%B8%8F-compliance-statement)
+- [Get the Software](#get-the-software)
+
+## Features
 
 | Feature | Description | Output |
 | --- | --- | --- |
-| ✅ Creator list collection | Collect creator list data based on Pugongying filtering conditions | CSV |
-| ✅ Creator detail collection | Enter creator detail pages by creator id and collect more complete commercial data | CSV |
-| ✅ Condition filters | Support keywords, note type, follower count, image-text quote, search page range, and other conditions | Collection task |
-| ✅ Cookie auto configuration | Built-in cookie helper that can automatically write to `cookie.txt` | cookie.txt |
-| ✅ Incremental saving | Save results during collection to reduce data loss caused by interruptions | CSV |
-| ✅ Runtime logs | Record runtime logs for troubleshooting | logs files |
+| Creator list collection | Collect creator list data based on Pugongying filtering conditions | CSV |
+| Creator detail collection | Enter creator detail pages by creator id and collect more complete commercial data | CSV |
+| Condition filters | Support keywords, note type, follower count, image-text quote, search page range, and other conditions | Collection task |
+| Cookie auto configuration | Built-in cookie helper that can automatically write to `cookie.txt` | cookie.txt |
+| Incremental saving | Save results during collection to reduce data loss caused by interruptions | CSV |
+| Runtime logs | Record runtime logs for troubleshooting | logs files |
 
-## 🚀 Quick Start
+## Quick Start
 
 1. Open [Releases](https://github.com/mashukui/pgy_spider/releases) and download the latest version.
 2. Extract the package and run the client for your operating system.
 3. Use the built-in cookie helper to configure your cookie.
-4. Log in to the software account (no account yet? [Day pass from 29 CNY, instant activation](#-pricing)).
+4. Log in to the software account (no account yet? [Day pass from 29 CNY, instant activation](#pricing)).
 5. Enter collection conditions such as note keyword, note type, follower count, image-text quote, and page range.
 6. Click "Start" and wait for the collection task to finish.
 7. Check the CSV files and log files in the software directory.
 
-## 💻 Supported Platforms
+## Supported Platforms
 
 | Platform | Support |
 | --- | --- |
 | Windows | Supported. Download and run the Windows client |
 | macOS | Supported. Download and run the macOS client |
 
-## 🖼️ Screenshots
+## Screenshots
 
 ### Collection Target
 
@@ -107,7 +122,7 @@ Log files are generated during collection, which helps locate issues when errors
 
 ![Log files](docs/images/readme/pgy_05.png)
 
-## 📊 Output Fields
+## Output Fields
 
 The software organizes CSV files based on the Pugongying filtering page and creator detail pages. Since there are many fields, the main field groups are shown first. You can expand the section below to view the full field list.
 
@@ -135,7 +150,7 @@ Keyword, page, Xiaohongshu nickname, Xiaohongshu ID, location, agency, data upda
 
 </details>
 
-## 🛠️ Technical Notes
+## Technical Notes
 
 The software is developed in `Python`. Core modules include:
 
@@ -151,7 +166,7 @@ The collection program integrates multiple page interfaces to organize creator l
 
 During collection, CSV files are saved automatically, and runtime logs are recorded in the `logs` directory. Because the fields come from multiple sources, actual collection results may be affected by account permissions, filtering conditions, platform page responses, network environment, and collection frequency.
 
-## 💰 Pricing
+## Pricing
 
 | Plan | Duration | Price | Recommended Usage |
 | --- | --- | --- | --- |
@@ -162,13 +177,13 @@ During collection, CSV files are saved automatically, and runtime logs are recor
 
 Purchase page: [https://mgnb.pro/product/pgy](https://mgnb.pro/product/pgy)
 
-## 🔐 License and Activation Rules
+## License and Activation Rules
 
 - The software uses account and password login (a phone number and password are provided after purchase). One account can only be used on one computer.
 - Only one software instance is allowed on a single computer. Multiple concurrent instances are not supported.
 - The software is maintained by the author, and future versions will be published through [GitHub Releases](https://github.com/mashukui/pgy_spider/releases).
 
-## 🕒 Changelog
+## Changelog
 
 | Version | Date | Notes |
 |---|---|---|
@@ -177,41 +192,66 @@ Purchase page: [https://mgnb.pro/product/pgy](https://mgnb.pro/product/pgy)
 
 > For the full release history, see [Releases](https://github.com/mashukui/pgy_spider/releases)
 
-## ❓ FAQ
+## FAQ
 
-### Can I use the software after changing computers or reinstalling the system?
+<details>
+<summary>Can I use the software after changing computers or reinstalling the system?</summary>
 
 Yes. Activation is bound to one computer per account. To switch devices, contact the [WeChat official account 老男孩的平凡之路](https://github.com/mashukui/mashukui/blob/main/wechat2.png) and request unbinding; after that you can log in on the new computer.
 
-### Do I need to purchase again for software updates?
+</details>
+
+<details>
+<summary>Do I need to purchase again for software updates?</summary>
 
 No. During the license period, all future versions are freely available on [GitHub Releases](https://github.com/mashukui/pgy_spider/releases). Just download the latest version and reinstall.
 
-### Do I need to install Python?
+</details>
+
+<details>
+<summary>Do I need to install Python?</summary>
 
 No. The software is packaged as a desktop client. Download the version for your operating system and run it directly.
 
-### What account permissions are required before use?
+</details>
+
+<details>
+<summary>What account permissions are required before use?</summary>
 
 You need to use an account that already has access to Pugongying. Pugongying usually requires an eligible business account to apply for access. The software does not bypass platform permission restrictions.
 
-### What is the cookie used for?
+</details>
+
+<details>
+<summary>What is the cookie used for?</summary>
 
 The cookie allows the software to access Pugongying page data under your current account session. Please use your own account cookie and keep related files secure.
 
-### Will collected data be lost if the task is interrupted?
+</details>
+
+<details>
+<summary>Will collected data be lost if the task is interrupted?</summary>
 
 The software continuously saves results during collection instead of waiting until the entire task is complete. If the task is interrupted, the completed portion of the data is usually still preserved in the result files.
 
-### Where are result files saved?
+</details>
+
+<details>
+<summary>Where are result files saved?</summary>
 
 By default, result files are saved in the software directory. CSV files and log files are generated based on the collection task.
 
-### How much data can it collect?
+</details>
+
+<details>
+<summary>How much data can it collect?</summary>
 
 The actual amount of data depends on account permissions, filtering conditions, platform API responses, network environment, and collection frequency. It is recommended to set a reasonable search page range and request pace.
 
-### What should I do if an error occurs?
+</details>
+
+<details>
+<summary>What should I do if an error occurs?</summary>
 
 Check the log files under the `logs` directory first. When reporting an issue, please provide:
 
@@ -220,6 +260,8 @@ Check the log files under the `logs` directory first. When reporting an issue, p
 - Filtering conditions used
 - Error screenshot
 - Log content around the time when the error occurred
+
+</details>
 
 ## ⚠️ Compliance Statement
 
@@ -235,7 +277,7 @@ Do not use this software for:
 
 Users are solely responsible for risks and liabilities caused by improper use.
 
-## 📦 Get the Software
+## Get the Software
 
 - GitHub Releases: [https://github.com/mashukui/pgy_spider/releases](https://github.com/mashukui/pgy_spider/releases)
 - WeChat official account: reply with `蒲公英` in `老男孩的平凡之路`
