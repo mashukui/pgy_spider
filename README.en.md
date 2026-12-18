@@ -17,21 +17,6 @@
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
 
-## Overview
-
-`pgy_spider` is a desktop GUI tool designed for Xiaohongshu Pugongying creator filtering, media buying, and KOL data organization. It is built around the Pugongying "Find Creators" page and supports filtering creators by note keyword, note type, follower count, image-text quote, and search page range. It can also enter creator detail pages to collect core fields such as quotes, follower demographics, read and engagement metrics, and sponsored note performance.
-
-Pugongying is Xiaohongshu's creator commercial collaboration platform. It usually requires an eligible business account with the required access permissions. After access is enabled, users can filter and match creators on the "Find Creators" page. This tool helps authorized users batch organize publicly visible collaboration reference data.
-
-It is suitable for the following scenarios:
-
-| Scenario | Description |
-| --- | --- |
-| Creator screening | Batch organize candidate KOLs by keyword, note type, follower count, quote range, and other filters |
-| Media buying | Compare creator quotes, estimated read cost, engagement medians, and sponsored note performance for campaign planning |
-| Brand seeding | Find suitable Xiaohongshu creators around industry, category, and competitor keywords |
-| Data archiving | Save creator profile data, follower demographics, and commercial collaboration data from Pugongying pages as CSV |
-
 ## Table of Contents
 
 - [Features](#features)
@@ -46,6 +31,21 @@ It is suitable for the following scenarios:
 - [FAQ](#faq)
 - [Compliance Statement](#%EF%B8%8F-compliance-statement)
 - [Get the Software](#get-the-software)
+
+## Overview
+
+`pgy_spider` is a desktop GUI tool designed for Xiaohongshu Pugongying creator filtering, media buying, and KOL data organization. It is built around the Pugongying "Find Creators" page and supports filtering creators by note keyword, note type, follower count, image-text quote, and search page range. It can also enter creator detail pages to collect core fields such as quotes, follower demographics, read and engagement metrics, and sponsored note performance.
+
+Pugongying is Xiaohongshu's creator commercial collaboration platform. It usually requires an eligible business account with the required access permissions. After access is enabled, users can filter and match creators on the "Find Creators" page. This tool helps authorized users batch organize publicly visible collaboration reference data.
+
+It is suitable for the following scenarios:
+
+| Scenario | Description |
+| --- | --- |
+| Creator screening | Batch organize candidate KOLs by keyword, note type, follower count, quote range, and other filters |
+| Media buying | Compare creator quotes, estimated read cost, engagement medians, and sponsored note performance for campaign planning |
+| Brand seeding | Find suitable Xiaohongshu creators around industry, category, and competitor keywords |
+| Data archiving | Save creator profile data, follower demographics, and commercial collaboration data from Pugongying pages as CSV |
 
 ## Features
 
