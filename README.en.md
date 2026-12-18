@@ -16,12 +16,9 @@
 
 - [Features](#features)
 - [Quick Start](#quick-start)
-- [Supported Platforms](#supported-platforms)
 - [Screenshots](#screenshots)
 - [Output Fields](#output-fields)
-- [Technical Notes](#technical-notes)
-- [Pricing](#pricing)
-- [License and Activation Rules](#license-and-activation-rules)
+- [Pricing and License](#pricing-and-license)
 - [Changelog](#changelog)
 - [FAQ](#faq)
 - [Compliance Statement](#%EF%B8%8F-compliance-statement)
@@ -53,17 +50,33 @@ It is suitable for the following scenarios:
 | Incremental saving | Save results during collection to reduce data loss caused by interruptions | CSV |
 | Runtime logs | Record runtime logs for troubleshooting | logs files |
 
+### Technical Notes
+
+The software is developed in `Python`. Core modules include:
+
+| Module | Purpose |
+| --- | --- |
+| tkinter | GUI interface |
+| requests | API requests |
+| json | Response parsing |
+| pandas | CSV export |
+| logging | Runtime logging |
+
+The collection program integrates multiple page interfaces to organize creator lists, organic notes, sponsored notes, follower counts, read cost, sponsored note read counts, agency information, and other data. To protect the author's intellectual property and prevent malicious piracy, this repository only provides software documentation and partial skeleton structure. The core collection code is not publicly available.
+
+During collection, CSV files are saved automatically, and runtime logs are recorded in the `logs` directory. Because the fields come from multiple sources, actual collection results may be affected by account permissions, filtering conditions, platform page responses, network environment, and collection frequency.
+
 ## Quick Start
 
 1. Open [Releases](https://github.com/mashukui/pgy_spider/releases) and download the latest version.
 2. Extract the package and run the client for your operating system.
 3. Use the built-in cookie helper to configure your cookie.
-4. Log in to the software account (no account yet? [Day pass from 29 CNY, instant activation](#pricing)).
+4. Log in to the software account (no account yet? [Day pass from 29 CNY, instant activation](#pricing-and-license)).
 5. Enter collection conditions such as note keyword, note type, follower count, image-text quote, and page range.
 6. Click "Start" and wait for the collection task to finish.
 7. Check the CSV files and log files in the software directory.
 
-## Supported Platforms
+### Supported Platforms
 
 | Platform | Support |
 | --- | --- |
@@ -145,23 +158,7 @@ Keyword, page, Xiaohongshu nickname, Xiaohongshu ID, location, agency, data upda
 
 </details>
 
-## Technical Notes
-
-The software is developed in `Python`. Core modules include:
-
-| Module | Purpose |
-| --- | --- |
-| tkinter | GUI interface |
-| requests | API requests |
-| json | Response parsing |
-| pandas | CSV export |
-| logging | Runtime logging |
-
-The collection program integrates multiple page interfaces to organize creator lists, organic notes, sponsored notes, follower counts, read cost, sponsored note read counts, agency information, and other data. To protect the author's intellectual property and prevent malicious piracy, this repository only provides software documentation and partial skeleton structure. The core collection code is not publicly available.
-
-During collection, CSV files are saved automatically, and runtime logs are recorded in the `logs` directory. Because the fields come from multiple sources, actual collection results may be affected by account permissions, filtering conditions, platform page responses, network environment, and collection frequency.
-
-## Pricing
+## Pricing and License
 
 | Plan | Duration | Price | Recommended Usage |
 | --- | --- | --- | --- |
@@ -172,7 +169,7 @@ During collection, CSV files are saved automatically, and runtime logs are recor
 
 Purchase page: [https://mgnb.pro/product/pgy](https://mgnb.pro/product/pgy)
 
-## License and Activation Rules
+### License and Activation Rules
 
 - The software uses account and password login (a phone number and password are provided after purchase). One account can only be used on one computer.
 - Only one software instance is allowed on a single computer. Multiple concurrent instances are not supported.
