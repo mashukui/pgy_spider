@@ -4,12 +4,9 @@
 
 [![Release](https://img.shields.io/github/v/release/mashukui/pgy_spider?style=flat)](https://github.com/mashukui/pgy_spider/releases) [![Last Update](https://img.shields.io/github/release-date/mashukui/pgy_spider?style=flat)](https://github.com/mashukui/pgy_spider/releases) ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-blue?style=flat)
 
+[Download Latest Release](https://github.com/mashukui/pgy_spider/releases) · [Video Demo](https://www.bilibili.com/video/BV14J4m1T7tb) · [Homepage](https://mashukui.github.io/pgy_spider/) · [Purchase Access](https://mgnb.pro/product/pgy)
+
 </div>
-
-> Pugongying scraper supporting filtered creator list and creator detail collection.
->
-> [Download Latest Release](https://github.com/mashukui/pgy_spider/releases) | [Video Demo](https://www.bilibili.com/video/BV14J4m1T7tb) | [Homepage](https://mashukui.github.io/pgy_spider/) | [Purchase Access](https://mgnb.pro/product/pgy)
-
 
 <p align="center">
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>

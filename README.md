@@ -4,11 +4,9 @@
 
 [![Release](https://img.shields.io/github/v/release/mashukui/pgy_spider?style=flat)](https://github.com/mashukui/pgy_spider/releases) [![最近更新](https://img.shields.io/github/release-date/mashukui/pgy_spider?style=flat)](https://github.com/mashukui/pgy_spider/releases) ![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20%7C%20macOS-blue?style=flat)
 
-</div>
+[下载最新版](https://github.com/mashukui/pgy_spider/releases) · [使用演示](https://www.bilibili.com/video/BV14J4m1T7tb) · [产品主页](https://mashukui.github.io/pgy_spider/) · [开通使用](https://mgnb.pro/product/pgy)
 
-> 蒲公英爬虫软件，支持按条件筛选博主列表，以及博主详情和商业数据采集。
->
-> [下载最新版](https://github.com/mashukui/pgy_spider/releases) | [使用演示](https://www.bilibili.com/video/BV14J4m1T7tb) | [产品主页](https://mashukui.github.io/pgy_spider/) | [开通使用](https://mgnb.pro/product/pgy)
+</div>
 
 <p align="center">
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
